@@ -1,5 +1,5 @@
 # my-website
-Spring AI SaaS CRUD application with React.js, Angular.js Java, Python and MySQL. Gen AI ML Engineer, Principal Software Engineer, Data Scientist, Multi Cloud Engineer
+Spring AI SaaS CRUD application with React.js, Angular.js, Java, Python and MySQL. Gen AI ML Engineer, Principal Software Engineer, Data Scientist, Multi Cloud Engineer
 
 ## Professional Experience
 
@@ -24,5 +24,5 @@ Extensive experience in advanced AI/ML technologies and data engineering:
 
 #### Data Migration & Integration
 - **Migration Projects**: Hands-on involvement in data migration initiatives
-- **Domain Integration**: Critical domains migration and integration expertise
+- **Domain Integration**: Critical domain migration and integration expertise
 - **Cross-Platform Data Movement**: Experience with complex data migration workflows
